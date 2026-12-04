@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.png
+
+# Keep only the 5 requested GIF renders in renders/
+renders/*
+!renders/vice_city.gif
+!renders/vice_city_morning.gif
+!renders/vice_city_noon.gif
+!renders/vice_city_evening.gif
+!renders/vice_city_night.gif
